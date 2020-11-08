@@ -50,17 +50,17 @@ In this 7 week class, students will:
 
 #### #3: After Effects (11/11/20)
 - Critique Storyboards / Assets
-- Discuss Understanding Comics
 - Demonstration: More After Effects
   - working with 3D cameras, lighting, and puppet tool
 
 
 #### #4: After Effects (11/18/20)
 - Review work in progress
+- Discuss Understanding Comics
 - Demonstration: More advanced After Effects:
   - Masks / Dynamic Masks / Effects / Expressions
 - Demonstration: Putting it all together
-  - After Effects / Adobe Premiere / Adobe Media Encoder
+  - After Effects / Adobe Media Encoder
 
 
 #### #5: Intro to Unity (11/25/20)
