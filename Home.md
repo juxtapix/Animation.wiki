@@ -54,7 +54,7 @@ In this 7 week class, students will:
   - working with 3D cameras, lighting, and puppet tool
 
 
-#### #4: After Effects (11/18/20)
+#### #4: Compositing (11/18/20)
 - Review work in progress
 - Discuss Understanding Comics
 - Demonstration: More advanced After Effects:
